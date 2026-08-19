@@ -1,0 +1,18 @@
+# Compiles Executables & Libraries
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+
+# IDE and Build Directories
+build/
+bin/
+.vs/
+out/
+CMakeSettings.json
+
+# Local Text Databases (keeps student test data private and prevents conflicts)
+data/
